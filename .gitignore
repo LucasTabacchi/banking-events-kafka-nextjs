@@ -1,0 +1,46 @@
+# --- Node / NextJS ---
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+.vercel/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# --- Environment ---
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- OS / Editor files ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Docker ---
+*.pid
+*.seed
+*.bak
+*.tmp
+
+# --- Output / temp ---
+tmp/
+out/
+logs/
+cache/
+*.tar
+*.zip
+
+# --- Specific for your structure ---
+services/**/node_modules/
+services/**/.next/
+app/node_modules/
+app/.next/
